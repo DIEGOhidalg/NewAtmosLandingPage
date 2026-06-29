@@ -1,0 +1,27 @@
+{
+  "name": "atmos-spa-landing",
+  "version": "1.0.0",
+  "description": "Landing page ATMOS SPA – Huella de Carbono para licitaciones del Gobierno de Chile",
+  "scripts": {
+    "start": "php -S localhost:8080",
+    "dev": "php -S localhost:8080 -t .",
+    "lint:css": "stylelint assets/css/*.css",
+    "build": "echo 'Listo para subir a hosting PHP'",
+    "open": "start index.html"
+  },
+  "keywords": [
+    "huella-carbono",
+    "huellaChile",
+    "licitaciones",
+    "mercado-publico",
+    "landing-page",
+    "php"
+  ],
+  "author": "ATMOS SPA",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0",
+    "php": ">=7.4"
+  }
+}

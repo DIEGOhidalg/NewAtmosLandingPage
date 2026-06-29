@@ -1,0 +1,20 @@
+# PDFs de diplomas (archivos locales, no van al repo)
+*.pdf
+
+# Imágenes originales en raíz (ya copiadas a assets/img/)
+LogoAtmosAmbiental.jpeg
+LogoAtmosAmbiental.png
+Co2.jpg
+615_COSTANERA_CENTER.jpg
+HuellaChile-436x272-1.jpeg
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+
+# Node
+node_modules/
