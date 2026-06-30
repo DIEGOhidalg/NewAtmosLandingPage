@@ -47,7 +47,7 @@ if (!empty($errors)) {
 }
 
 /* ── Configuración de correo ── */
-$to      = 'atmoschilespa@gmail.com';
+$to      = 'cristianhidalgo@atmospa.cl';
 $subject = '=?UTF-8?B?' . base64_encode('Nuevo lead Huella de Carbono - ATMOS SPA') . '?=';
 
 $fecha = date('d/m/Y H:i', time());

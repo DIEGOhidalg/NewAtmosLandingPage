@@ -153,6 +153,33 @@
     }, 1800);
   }
 
+  /* ── Diplomas carousel ── */
+  const track = document.getElementById('diplomasTrack');
+  const btnPrev = document.getElementById('diplomasPrev');
+  const btnNext = document.getElementById('diplomasNext');
+  const counter = document.getElementById('diplomasCounter');
+
+  if (track && btnPrev && btnNext) {
+    const cardWidth = 280 + 24; // card width + gap
+    const total = track.querySelectorAll('.diploma-card').length;
+    let current = 0;
+
+    function scrollTo(idx) {
+      current = Math.max(0, Math.min(idx, total - 1));
+      track.scrollTo({ left: current * cardWidth, behavior: 'smooth' });
+      if (counter) counter.textContent = (current + 1) + ' / ' + total;
+    }
+
+    btnPrev.addEventListener('click', function () { scrollTo(current - 1); });
+    btnNext.addEventListener('click', function () { scrollTo(current + 1); });
+
+    // Sync counter on manual scroll
+    track.addEventListener('scroll', function () {
+      current = Math.round(track.scrollLeft / cardWidth);
+      if (counter) counter.textContent = (current + 1) + ' / ' + total;
+    }, { passive: true });
+  }
+
 })();
 
 /* ── Shake keyframe ── */

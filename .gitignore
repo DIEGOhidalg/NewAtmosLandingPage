@@ -1,5 +1,7 @@
-# PDFs de diplomas (archivos locales, no van al repo)
+# PDFs en raíz (archivos locales)
 *.pdf
+# Permitir diplomas en assets
+!assets/diplomas/*.pdf
 
 # Imágenes originales en raíz (ya copiadas a assets/img/)
 LogoAtmosAmbiental.jpeg

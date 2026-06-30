@@ -925,6 +925,214 @@ img { max-width: 100%; height: auto; }
   line-height: 1.7;
 }
 
+/* ── Diplomas ── */
+#diplomas {
+  padding: 90px 0;
+  background: var(--color-bg);
+  overflow: hidden;
+}
+
+.diplomas-track-wrapper {
+  position: relative;
+}
+
+.diplomas-track-wrapper::before,
+.diplomas-track-wrapper::after {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 80px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.diplomas-track-wrapper::before {
+  left: 0;
+  background: linear-gradient(90deg, var(--color-bg) 0%, transparent 100%);
+}
+
+.diplomas-track-wrapper::after {
+  right: 0;
+  background: linear-gradient(270deg, var(--color-bg) 0%, transparent 100%);
+}
+
+.diplomas-track {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding: 16px 40px 24px;
+  scrollbar-width: none;
+}
+
+.diplomas-track::-webkit-scrollbar { display: none; }
+
+.diploma-card {
+  flex: 0 0 280px;
+  scroll-snap-align: start;
+  background: #fff;
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--color-border);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.diploma-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-cta));
+}
+
+.diploma-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-primary);
+}
+
+.diploma-badge-img {
+  width: 80px;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 8px rgba(18,125,128,0.15));
+}
+
+.diploma-seal {
+  width: 56px;
+  height: 56px;
+  background: var(--color-secondary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  border: 3px solid var(--color-primary);
+}
+
+.diploma-card-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 10px;
+}
+
+.diploma-card-company {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--color-text);
+  line-height: 1.3;
+  margin-bottom: 8px;
+  min-height: 2.6em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.diploma-card-meta {
+  font-size: 0.75rem;
+  color: var(--color-gray-mid);
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+.diploma-divider {
+  width: 40px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-cta));
+  border-radius: 2px;
+  margin: 0 auto 18px;
+}
+
+.btn-view-diploma {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-secondary);
+  color: var(--color-primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  padding: 9px 18px;
+  border-radius: 50px;
+  transition: var(--transition);
+  text-decoration: none;
+  border: 1.5px solid var(--color-border);
+  margin-top: auto;
+}
+
+.btn-view-diploma:hover {
+  background: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.diplomas-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.diplomas-nav-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+  background: #fff;
+  color: var(--color-primary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+  flex-shrink: 0;
+}
+
+.diplomas-nav-btn:hover {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.diplomas-counter {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-gray-mid);
+  font-family: var(--font-heading);
+  min-width: 60px;
+  text-align: center;
+}
+
+.diplomas-total-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: 50px;
+  margin-bottom: 32px;
+}
+
 /* ── FAQ ── */
 #faq {
   padding: 90px 0;
