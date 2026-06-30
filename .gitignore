@@ -1,6 +1,7 @@
-# PDFs en la raíz (usar /ruta para anclar solo al root)
+# Archivos originales en la raíz (usar / para anclar solo al root)
 /*.pdf
-!assets/diplomas/*.pdf
+/*.jpg
+!assets/diplomas/*.jpg
 
 # Imágenes originales solo en la raíz del proyecto
 /LogoAtmosAmbiental.jpeg

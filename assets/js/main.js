@@ -160,7 +160,7 @@
   const counter = document.getElementById('diplomasCounter');
 
   if (track && btnPrev && btnNext) {
-    const cardWidth = 280 + 24; // card width + gap
+    const cardWidth = 300 + 24; // card width + gap
     const total = track.querySelectorAll('.diploma-card').length;
     let current = 0;
 
