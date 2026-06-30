@@ -1,14 +1,13 @@
-# PDFs en raíz (archivos locales)
-*.pdf
-# Permitir diplomas en assets
+# PDFs en la raíz (usar /ruta para anclar solo al root)
+/*.pdf
 !assets/diplomas/*.pdf
 
-# Imágenes originales en raíz (ya copiadas a assets/img/)
-LogoAtmosAmbiental.jpeg
-LogoAtmosAmbiental.png
-Co2.jpg
-615_COSTANERA_CENTER.jpg
-HuellaChile-436x272-1.jpeg
+# Imágenes originales solo en la raíz del proyecto
+/LogoAtmosAmbiental.jpeg
+/LogoAtmosAmbiental.png
+/Co2.jpg
+/615_COSTANERA_CENTER.jpg
+/HuellaChile-436x272-1.jpeg
 
 # Sistema
 .DS_Store
